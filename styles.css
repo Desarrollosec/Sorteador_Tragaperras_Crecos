@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background: url('Img/fondo-de-juego.jpg') no-repeat center center fixed; /* Ruta relativa */
+    background-size: cover; /* Ajusta la imagen al tamaño de la pantalla */
+    color: #fff;
+}
+
+.slot-machine {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid #fff;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo negro con opacidad */
+    overflow: hidden;
+    margin-top: 100px;
+    margin-right: 200px;
+}
+
+.reel {
+    width: 100px;
+    height: 100px;
+    margin: 0 10px;
+    border: 2px solid #fff;
+    border-radius: 5px;
+    background-color: #000;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reel img {
+    width: 70px; /* Reduce el tamaño del ícono */
+    height: 70px; /* Reduce el tamaño del ícono */
+    position: absolute;
+    animation: spin linear infinite;
+    top: 10px; /* Posición inicial 10px más abajo */
+}
+
+@keyframes spin {
+    0% {
+        transform: translateY(-100%);
+    }
+    100% {
+        transform: translateY(100%);
+    }
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    color: #ffffff; /* Texto blanco */
+    background-color: #c93731; /* Color de fondo */
+    border: none;
+    border-radius: 70px;
+    cursor: pointer;
+    margin-right: 180px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #a52b25; /* Color más oscuro al pasar el mouse */
+}
